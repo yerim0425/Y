@@ -1,0 +1,41 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Box,Noto Sans KR,72,&H00101010,&H00101010,&H003BF4FF,&H00000000,-1,0,0,0,88,100,-1,0,3,15,0,5,20,20,0,1
+Style: Big,Cute Font,215,&H00FFFFFF,&H00FFFFFF,&H00141414,&H64000000,0,0,0,0,100,100,0,0,1,7,4,5,20,20,0,1
+Style: HookY,Cute Font,250,&H00A0F2F8,&H00A0F2F8,&H00202830,&H64000000,0,0,0,0,100,100,0,0,1,5,4,5,20,20,0,1
+Style: HookS,Noto Sans KR,62,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,-1,0,0,0,95,100,0,0,1,0,3,5,20,20,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:03.67,HookS,,0,0,0,,{\pos(540,345)}2027년엔 진짜
+Dialogue: 1,0:00:00.00,0:00:03.67,HookY,,0,0,0,,{\pos(540,640)}여자들
+Dialogue: 1,0:00:02.23,0:00:03.67,HookY,,0,0,0,,{\pos(540,885)}제발
+Dialogue: 1,0:00:02.67,0:00:03.67,HookY,,0,0,0,,{\pos(540,1130)}인스타 하자!
+Dialogue: 1,0:00:03.67,0:00:07.00,Box,,0,0,0,,{\pos(540,960)\fs64}특히 쇼핑/옷/화장품/집꾸/요리 좋아하면?
+Dialogue: 1,0:00:08.07,0:00:09.73,Box,,0,0,0,,{\pos(540,960)}좋아하는 옷 소개하다가
+Dialogue: 1,0:00:09.73,0:00:11.33,Box,,0,0,0,,{\pos(540,960)}이제는 옷을 사는 게 아니라
+Dialogue: 1,0:00:11.33,0:00:13.77,Box,,0,0,0,,{\pos(540,960)}소개하면서 돈을 벌고 있어요
+Dialogue: 1,0:00:15.13,0:00:16.53,Box,,0,0,0,,{\pos(540,960)}심지어 영상 하나 올리고
+Dialogue: 1,0:00:16.53,0:00:19.13,Box,,0,0,0,,{\pos(540,1150)}직장인 한 달 월급 이상 벌기도 해요
+Dialogue: 1,0:00:19.13,0:00:21.23,Box,,0,0,0,,{\pos(540,960)}이건 진짜 많은 분들이 모르는데
+Dialogue: 1,0:00:21.23,0:00:23.77,Box,,0,0,0,,{\pos(540,960)}새로 시작한 1-2천명 뷰티 계정에
+Dialogue: 1,0:00:23.77,0:00:26.03,Box,,0,0,0,,{\pos(540,1150)}더 많은 광고 제안이 들어와요
+Dialogue: 1,0:00:26.03,0:00:28.40,Box,,0,0,0,,{\pos(540,960)}직접 계정 키우면서 터득한
+Dialogue: 1,0:00:28.40,0:00:29.83,Box,,0,0,0,,{\pos(540,960)}팔로워 늘리는 법부터
+Dialogue: 1,0:00:29.83,0:00:31.13,Box,,0,0,0,,{\pos(540,960)}광고 받는 루트,
+Dialogue: 1,0:00:31.13,0:00:32.47,Box,,0,0,0,,{\pos(540,960)}실제 수익화 방법까지
+Dialogue: 1,0:00:32.47,0:00:33.87,Box,,0,0,0,,{\pos(540,960)}싹 정리했어요
+Dialogue: 1,0:00:33.87,0:00:35.33,Box,,0,0,0,,{\pos(540,960)}2027년엔 여러분도
+Dialogue: 1,0:00:35.33,0:00:37.70,Box,,0,0,0,,{\pos(540,960)}좋아하는 걸로 돈 벌어보셨으면 해서
+Dialogue: 1,0:00:37.70,0:00:40.50,Box,,0,0,0,,{\pos(540,960)}딱 48시간만 공유할게요!
+Dialogue: 1,0:00:07.00,0:00:08.07,Big,,0,0,0,,{\pos(540,960)}무조건이에요!!
+Dialogue: 1,0:00:13.77,0:00:15.13,Big,,0,0,0,,{\pos(540,960)}협찬은 기본
+Dialogue: 1,0:00:16.53,0:00:19.13,Big,,0,0,0,,{\pos(540,930)}월급 이상
+Dialogue: 1,0:00:23.77,0:00:26.03,Big,,0,0,0,,{\pos(540,930)}광고 제안
