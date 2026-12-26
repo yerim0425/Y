@@ -1,0 +1,67 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: A_Body,Pretendard Medium,48,&H00FFFFFF,&H00FFFFFF,&H90000000,&H80000000,0,0,0,0,90,100,0,0,1,1,2,5,40,40,0,1
+Style: A_Sub,Pretendard Medium,42,&H00FFFFFF,&H00FFFFFF,&H003F30A0,&H00000000,0,0,0,0,90,100,0,0,3,9,0,5,40,40,0,1
+Style: D_Cap,Pretendard Medium,66,&H00FFFFFF,&H00FFFFFF,&HA0000000,&H96000000,0,0,0,0,100,100,2,0,1,1.2,2,5,40,40,0,1
+Style: F_Tag,Pretendard Medium,50,&H00101010,&H00101010,&H00B8F3FF,&H00000000,0,0,0,0,85,100,0,0,3,10,0,5,40,40,0,1
+Style: F_Hook,Gothic A1 Light,230,&H00FFFFFF,&H00FFFFFF,&H00302820,&H64000000,0,0,0,0,78,100,-3,0,1,3.5,2,5,20,20,0,1
+Style: F_Label,Pretendard Medium,50,&H00101010,&H00101010,&H00B8F3FF,&H00000000,0,0,0,0,85,100,0,0,3,11,0,5,40,40,0,1
+Style: H_Hook,Pretendard,186,&H00FFFFFF,&H00FFFFFF,&H00303030,&H00000000,-1,0,0,0,66,112,-4,0,1,1,0,5,20,20,0,1
+Style: H_HookSh,Pretendard,186,&HA0000000,&HA0000000,&HA0000000,&H00000000,-1,0,0,0,66,112,-4,0,1,3,0,5,20,20,0,1
+Style: H_Cap,Pretendard Medium,46,&H00FFFFFF,&H00FFFFFF,&H80000000,&H80000000,0,0,0,0,95,100,0,0,1,1,2,5,40,40,0,1
+Style: G_Title,Pretendard SemiBold,215,&H00FFFFFF,&H00FFFFFF,&H00000000,&H70000000,0,0,0,0,72,100,-6,0,1,0,4,5,20,20,0,1
+Style: G_Label,Pretendard Medium,95,&H00FFFFFF,&H00FFFFFF,&H00000000,&H70000000,0,0,0,0,72,100,-2,0,1,0,3,5,20,20,0,1
+Style: I_Hook,Song Myung,240,&H00FFFFFF,&H00FFFFFF,&H00181818,&H78000000,0,0,0,0,54,118,-8,0,1,4,3,5,20,20,0,1
+Style: I_Small,Song Myung,135,&H00FFFFFF,&H00FFFFFF,&H00181818,&H78000000,0,0,0,0,58,114,-5,0,1,3,2,5,20,20,0,1
+
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.93,0:00:05.60,A_Body,,0,0,0,,{\pos(540,1120)}할리우드에서 가장 영향력 있는
+Dialogue: 0,0:00:05.60,0:00:07.60,A_Body,,0,0,0,,{\pos(540,1120)}스타일리스트 25인으로 선정된
+Dialogue: 0,0:00:07.60,0:00:08.60,A_Body,,0,0,0,,{\pos(540,1120)}엘리 월시는
+Dialogue: 0,0:00:08.60,0:00:09.63,A_Body,,0,0,0,,{\pos(540,1120)}우리가 입는 옷이
+Dialogue: 0,0:00:09.63,0:00:11.40,A_Body,,0,0,0,,{\pos(540,1120)}생각과 행동까지 영향을 준다고
+Dialogue: 0,0:00:11.40,0:00:12.37,A_Body,,0,0,0,,{\pos(540,1120)}얘기를 하는데요
+Dialogue: 0,0:00:12.37,0:00:14.57,A_Body,,0,0,0,,{\pos(540,1120)}심리학에선 이걸 '착의 인지'라고 해요
+Dialogue: 0,0:00:12.37,0:00:14.57,A_Sub,,0,0,0,,{\pos(540,1185)}Enclothed Cognition
+Dialogue: 0,0:00:14.57,0:00:16.33,A_Body,,0,0,0,,{\pos(540,1120)}마음에 드는 옷을 입은 날엔
+Dialogue: 0,0:00:16.33,0:00:17.50,A_Body,,0,0,0,,{\pos(540,1120)}괜히 어깨도 펴지고
+Dialogue: 0,0:00:17.50,0:00:19.03,A_Body,,0,0,0,,{\pos(540,1120)}걸음걸이부터 달라지잖아요
+Dialogue: 0,0:00:19.03,0:00:21.33,A_Body,,0,0,0,,{\pos(540,1120)}자신감이 붙은 날에는 선택도 달라지고
+Dialogue: 0,0:00:21.33,0:00:22.30,A_Body,,0,0,0,,{\pos(540,1120)}그게 나비 효과처럼
+Dialogue: 0,0:00:22.30,0:00:23.93,A_Body,,0,0,0,,{\pos(540,1120)}다른 기회를 불러오는 거죠
+Dialogue: 0,0:00:23.93,0:00:25.60,A_Body,,0,0,0,,{\pos(540,1120)}근데 막상 바쁜 아침에
+Dialogue: 0,0:00:25.60,0:00:27.83,A_Body,,0,0,0,,{\pos(540,1120)}아무거나 주섬주섬 입고 나가잖아요
+Dialogue: 0,0:00:27.83,0:00:29.93,A_Body,,0,0,0,,{\pos(540,1120)}그럴 땐 딱 두 가지만 기억하세요
+Dialogue: 0,0:00:29.93,0:00:31.00,A_Body,,0,0,0,,{\pos(540,1120)}첫 번째, 아우터
+Dialogue: 0,0:00:31.00,0:00:31.97,A_Body,,0,0,0,,{\pos(540,1120)}겨울엔 아우터가
+Dialogue: 0,0:00:31.97,0:00:33.73,A_Body,,0,0,0,,{\pos(540,1120)}전체 분위기를 결정하거든요?
+Dialogue: 0,0:00:33.73,0:00:35.10,A_Body,,0,0,0,,{\pos(540,1120)}이 쿠앤크 롱코트는
+Dialogue: 0,0:00:35.10,0:00:36.67,A_Body,,0,0,0,,{\pos(540,1120)}입체적인 조직감이 있어서
+Dialogue: 0,0:00:36.67,0:00:37.70,A_Body,,0,0,0,,{\pos(540,1120)}훨씬 세련돼 보이더라고요
+Dialogue: 0,0:00:37.70,0:00:39.73,A_Body,,0,0,0,,{\pos(540,1120)}두 번째, 포인트 컬러는 하나
+Dialogue: 0,0:00:39.73,0:00:41.23,A_Body,,0,0,0,,{\pos(540,1120)}최근 김고은님 피드에서
+Dialogue: 0,0:00:41.23,0:00:43.27,A_Body,,0,0,0,,{\pos(540,1120)}애플 그린 목도리 보고 반해서
+Dialogue: 0,0:00:41.23,0:00:43.27,A_Sub,,0,0,0,,{\pos(540,1185)}애플 그린
+Dialogue: 0,0:00:43.27,0:00:44.37,A_Body,,0,0,0,,{\pos(540,1120)}저는 비슷한 느낌의
+Dialogue: 0,0:00:44.37,0:00:46.03,A_Body,,0,0,0,,{\pos(540,1120)}시엔느 목도리로 해봤어요
+Dialogue: 0,0:00:46.03,0:00:48.17,A_Body,,0,0,0,,{\pos(540,1120)}심플하지만 감도는 다 살아있어서
+Dialogue: 0,0:00:48.17,0:00:49.43,A_Body,,0,0,0,,{\pos(540,1120)}최근 입은 코디 중
+Dialogue: 0,0:00:49.43,0:00:50.97,A_Body,,0,0,0,,{\pos(540,1120)}가장 만족스러운 착장이에요
+Dialogue: 0,0:00:49.43,0:00:50.97,A_Sub,,0,0,0,,{\pos(540,1185)}인생 착장
+Dialogue: 0,0:00:50.97,0:00:51.90,A_Body,,0,0,0,,{\pos(540,1120)}우리 내년에는
+Dialogue: 0,0:00:51.90,0:00:54.07,A_Body,,0,0,0,,{\pos(540,1120)}되고 싶은 내 모습을 먼저 입어봅시다
+Dialogue: 0,0:00:00.00,0:00:03.93,H_HookSh,,0,0,0,,{\pos(540,1118)\blur6\fs96}세계적인 스타일리스트한테 배운
+Dialogue: 1,0:00:00.00,0:00:03.93,H_Hook,,0,0,0,,{\pos(540,1115)\fs96}세계적인 스타일리스트한테 배운
+Dialogue: 0,0:00:00.00,0:00:03.93,H_HookSh,,0,0,0,,{\pos(540,1258)\blur6}27년 술술 풀리는
+Dialogue: 1,0:00:00.00,0:00:03.93,H_Hook,,0,0,0,,{\pos(540,1255)}{\c&HFFB3C6&}27년{\c&HFFFFFF&} 술술 풀리는
+Dialogue: 0,0:00:01.00,0:00:03.93,H_HookSh,,0,0,0,,{\pos(540,1428)\blur6}성공 비밀
+Dialogue: 1,0:00:01.00,0:00:03.93,H_Hook,,0,0,0,,{\pos(540,1425)}{\c&HFFB3C6&}성공 비밀
