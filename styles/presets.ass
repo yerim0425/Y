@@ -3,6 +3,7 @@
 ; 남긴 프리셋: A_=감성 브이로그 자막 / D_=시스템 한 줄 자막 / F_=제품 추천 썸네일(흰색)+노란 라벨 자막 / H_=댓글 답변형(타투 모델 레퍼런스): 훅 키워드 하늘색 \c&HFAE796& / G_=썸네일 텍스트(큰 흰 제목+대괄호 라벨, 장식 기호 없음) / I_=사우나 계정 썸네일(붓글씨 흰색+키워드 줄 크림색 \c&HB8F4F8&)
 ; H 훅은 두 줄씩 씀: Layer0 H_HookSh {\pos(x,y+3)\blur6}글자(그림자) + Layer1 H_Hook {\pos(x,y)}글자. 키워드 {\c&HFAE796&}하늘색
 ; 배치 규칙: 얼굴을 절대 가리지 않는다. 모든 자막·썸네일 글씨는 턱 밑 (chin.py로 위치 계산)
+; F 훅 타자 효과는 \k 쓰지 말고 글자마다 {\alpha&HFF&\t(t,t,\alpha&H00&)} 로 (\k는 테두리만 먼저 보여서 회색처럼 보임). 썸네일 정지 화면은 효과 없이 흰색 그대로
 ScriptType: v4.00+
 PlayResX: 1080
 PlayResY: 1920
@@ -15,7 +16,7 @@ Style: A_Body,Pretendard Medium,48,&H00FFFFFF,&H00FFFFFF,&H90000000,&H80000000,0
 Style: A_Sub,Pretendard Medium,42,&H00FFFFFF,&H00FFFFFF,&H003F30A0,&H00000000,0,0,0,0,90,100,0,0,3,9,0,5,40,40,0,1
 Style: D_Cap,Pretendard Medium,66,&H00FFFFFF,&H00FFFFFF,&HA0000000,&H96000000,0,0,0,0,100,100,2,0,1,1.2,2,5,40,40,0,1
 Style: F_Tag,Pretendard Medium,50,&H00101010,&H00101010,&H00B8F3FF,&H00000000,0,0,0,0,85,100,0,0,3,10,0,5,40,40,0,1
-Style: F_Hook,Gothic A1 Light,230,&H00FFFFFF,&HFF000000,&H00302820,&H64000000,0,0,0,0,78,100,-3,0,1,3.5,2,5,20,20,0,1
+Style: F_Hook,Gothic A1 Light,230,&H00FFFFFF,&H00FFFFFF,&H00302820,&H64000000,0,0,0,0,78,100,-3,0,1,3.5,2,5,20,20,0,1
 Style: F_Label,Pretendard Medium,50,&H00101010,&H00101010,&H00B8F3FF,&H00000000,0,0,0,0,85,100,0,0,3,11,0,5,40,40,0,1
 Style: H_Hook,Pretendard,186,&H00FFFFFF,&H00FFFFFF,&H00303030,&H00000000,-1,0,0,0,66,112,-4,0,1,1,0,5,20,20,0,1
 Style: H_HookSh,Pretendard,186,&HA0000000,&HA0000000,&HA0000000,&H00000000,-1,0,0,0,66,112,-4,0,1,3,0,5,20,20,0,1
