@@ -7,8 +7,8 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: SitCom,Gaegu,92,&H00FFFFFF,&H00FFFFFF,&H00202020,&H64000000,-1,0,0,0,100,100,0,0,1,3.5,2,5,40,40,0,1
 Style: A_Body,Pretendard Medium,48,&H00FFFFFF,&H00FFFFFF,&H90000000,&H80000000,0,0,0,0,90,100,0,0,1,1,2,5,40,40,0,1
-Style: A_SubY,Pretendard Medium,42,&H00101010,&H00101010,&H00B8F3FF,&H00000000,0,0,0,0,90,100,0,0,3,9,0,5,40,40,0,1
 Style: A_Sub,Pretendard Medium,42,&H00FFFFFF,&H00FFFFFF,&H003F30A0,&H00000000,0,0,0,0,90,100,0,0,3,9,0,5,40,40,0,1
 Style: D_Cap,Pretendard Medium,66,&H00FFFFFF,&H00FFFFFF,&HA0000000,&H96000000,0,0,0,0,100,100,2,0,1,1.2,2,5,40,40,0,1
 Style: F_Tag,Pretendard Medium,50,&H00101010,&H00101010,&H00B8F3FF,&H00000000,0,0,0,0,85,100,0,0,3,10,0,5,40,40,0,1
@@ -24,38 +24,37 @@ Style: I_Small,Song Myung,135,&H00FFFFFF,&H00FFFFFF,&H00181818,&H78000000,0,0,0,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.00,0:00:03.80,A_Body,,0,0,0,,{\pos(540,1150)}대박이다 저 너무 신기해서 소름 돋아요
-Dialogue: 0,0:00:08.13,0:00:09.13,A_Body,,0,0,0,,{\pos(540,1150)}요즘 브랜드마다 이렇게
-Dialogue: 0,0:00:09.13,0:00:11.90,A_Body,,0,0,0,,{\pos(540,1150)}밑단에 퍼가 들어간 스커트가 많이 보이는데
-Dialogue: 0,0:00:11.90,0:00:14.17,A_Body,,0,0,0,,{\pos(540,1150)}아니 옷장에 스커트가 그렇게 많은데
-Dialogue: 0,0:00:14.17,0:00:15.80,A_Body,,0,0,0,,{\pos(540,1150)}이런 스커트만 없는 거예요
-Dialogue: 0,0:00:15.80,0:00:17.40,A_Body,,0,0,0,,{\pos(540,1150)}단독으로 입어도 예쁘지만
-Dialogue: 0,0:00:17.40,0:00:19.00,A_Body,,0,0,0,,{\pos(540,1150)}저는 마침 안 입는 퍼자켓
-Dialogue: 0,0:00:19.00,0:00:21.07,A_Body,,0,0,0,,{\pos(540,1150)}컬러까지 딱 봐도 조화롭길래
-Dialogue: 0,0:00:21.07,0:00:22.97,A_Body,,0,0,0,,{\pos(540,1150)}무작정 수선집에 챙겨갔어요
-Dialogue: 0,0:00:22.97,0:00:25.10,A_Body,,0,0,0,,{\pos(540,1150)}이거 그냥 잘라서 붙이면 되는 거 아니야?
-Dialogue: 0,0:00:25.10,0:00:27.13,A_Body,,0,0,0,,{\pos(540,1150)}라고 생각하면 진짜 오산인 게
-Dialogue: 0,0:00:27.13,0:00:29.47,A_Body,,0,0,0,,{\pos(540,1150)}퍼 3cm 정도를 한 바퀴 붙이기로 하고
-Dialogue: 0,0:00:27.13,0:00:29.47,A_SubY,,0,0,0,,{\pos(540,1215)}3cm
-Dialogue: 0,0:00:29.47,0:00:31.60,A_Body,,0,0,0,,{\pos(540,1150)}바로 사장님 집도가 시작되었는데
-Dialogue: 0,0:00:31.60,0:00:34.17,A_Body,,0,0,0,,{\pos(540,1150)}실밥 하나씩 조심스레 뜯은 다음에
-Dialogue: 0,0:00:34.17,0:00:36.40,A_Body,,0,0,0,,{\pos(540,1150)}붙일 원단 3cm 알맞게 표시하고
-Dialogue: 0,0:00:36.40,0:00:38.43,A_Body,,0,0,0,,{\pos(540,1150)}여기서부터가 너무 신기했던 게
-Dialogue: 0,0:00:38.43,0:00:40.27,A_Body,,0,0,0,,{\pos(540,1150)}퍼자켓을 싹둑 자르면
-Dialogue: 0,0:00:40.27,0:00:41.60,A_Body,,0,0,0,,{\pos(540,1150)}털까지 같이 잘려서
-Dialogue: 0,0:00:41.60,0:00:44.10,A_Body,,0,0,0,,{\pos(540,1150)}진짜 강아지 미용 망한 것처럼 되거든요?!
-Dialogue: 0,0:00:44.10,0:00:46.10,A_Body,,0,0,0,,{\pos(540,1150)}안감 원단만 위에 가볍게 잘라주니까
-Dialogue: 0,0:00:46.10,0:00:48.50,A_Body,,0,0,0,,{\pos(540,1150)}털이 안 잘리고 스르륵 갈라지는 거예요
-Dialogue: 0,0:00:48.50,0:00:50.73,A_Body,,0,0,0,,{\pos(540,1150)}그렇게 완성된 기다란 퍼를
-Dialogue: 0,0:00:50.73,0:00:51.93,A_Body,,0,0,0,,{\pos(540,1150)}박음질만 하면 끝인데
-Dialogue: 0,0:00:51.93,0:00:53.70,A_Body,,0,0,0,,{\pos(540,1150)}확실히 퍼를 두르니까
-Dialogue: 0,0:00:53.70,0:00:56.17,A_Body,,0,0,0,,{\pos(540,1150)}그 짧은 시간에도 보온성이 확 올라가는 게
-Dialogue: 0,0:00:53.70,0:00:56.17,A_SubY,,0,0,0,,{\pos(540,1215)}보온성 UP
-Dialogue: 0,0:00:56.17,0:00:58.43,A_Body,,0,0,0,,{\pos(540,1150)}느껴져서 너무 잘한 선택이었고
-Dialogue: 0,0:00:58.43,0:01:00.83,A_Body,,0,0,0,,{\pos(540,1150)}스커트 완성되면 2탄으로 돌아올게요
-Dialogue: 0,0:00:03.75,0:00:08.10,H_HookSh,,0,0,0,,{\pos(540,1003)\blur6\fs96}동대문 말고 집에 있는 옷으로
-Dialogue: 1,0:00:03.75,0:00:08.10,H_Hook,,0,0,0,,{\pos(540,1000)\fs96}{\c&HFFB3C6&}동대문{\c&HFFFFFF&} 말고 집에 있는 옷으로
-Dialogue: 0,0:00:03.75,0:00:08.10,H_HookSh,,0,0,0,,{\pos(540,1143)\blur6}나만의 스커트
-Dialogue: 1,0:00:03.75,0:00:08.10,H_Hook,,0,0,0,,{\pos(540,1140)}나만의 {\c&HFFB3C6&}스커트
-Dialogue: 0,0:00:06.00,0:00:08.10,H_HookSh,,0,0,0,,{\pos(540,1313)\blur6}만들기 1탄
-Dialogue: 1,0:00:06.00,0:00:08.10,H_Hook,,0,0,0,,{\pos(540,1310)}만들기 1탄
+Dialogue: 0,0:00:00.00,0:00:01.30,SitCom,,0,0,0,,{\pos(540,430)}허어~ 대박이다
+Dialogue: 0,0:00:01.30,0:00:03.40,SitCom,,0,0,0,,{\pos(540,430)\fs80}사장님 저 너무 신기해서\N소름 돋아요
+Dialogue: 0,0:00:08.13,0:00:09.43,A_Body,,0,0,0,,{\pos(540,790)}요즘 브랜드마다 이렇게
+Dialogue: 0,0:00:09.43,0:00:11.90,A_Body,,0,0,0,,{\pos(540,790)}밑단에 퍼가 들어간 스커트가 많이 보이는데
+Dialogue: 0,0:00:11.90,0:00:14.17,A_Body,,0,0,0,,{\pos(540,790)}아니 옷장에 스커트가 그렇게 많은데
+Dialogue: 0,0:00:14.17,0:00:15.80,A_Body,,0,0,0,,{\pos(540,790)}이런 스커트만 없는 거예요
+Dialogue: 0,0:00:15.80,0:00:17.40,A_Body,,0,0,0,,{\pos(540,790)}단독으로 입어도 예쁘지만
+Dialogue: 0,0:00:17.40,0:00:19.03,A_Body,,0,0,0,,{\pos(540,790)}저는 마침 안 입는 퍼자켓
+Dialogue: 0,0:00:19.03,0:00:21.07,A_Body,,0,0,0,,{\pos(540,790)}컬러까지 딱 봐도 조화롭길래
+Dialogue: 0,0:00:21.07,0:00:22.97,A_Body,,0,0,0,,{\pos(540,790)}무작정 수선집에 챙겨갔어요
+Dialogue: 0,0:00:22.97,0:00:25.10,A_Body,,0,0,0,,{\pos(540,790)}이거 그냥 잘라서 붙이면 되는 거 아니야?
+Dialogue: 0,0:00:25.10,0:00:27.13,A_Body,,0,0,0,,{\pos(540,790)}라고 생각하면 진짜 오산인 게
+Dialogue: 0,0:00:27.13,0:00:29.67,A_Body,,0,0,0,,{\pos(540,790)}퍼 3cm 정도를 한 바퀴 붙이기로 하고
+Dialogue: 0,0:00:29.67,0:00:31.93,A_Body,,0,0,0,,{\pos(540,790)}바로 사장님 집도가 시작되었는데
+Dialogue: 0,0:00:31.93,0:00:34.17,A_Body,,0,0,0,,{\pos(540,790)}실밥 하나씩 조심스레 뜯은 다음에
+Dialogue: 0,0:00:34.17,0:00:36.63,A_Body,,0,0,0,,{\pos(540,790)}붙일 원단 3cm 알맞게 표시하고
+Dialogue: 0,0:00:36.63,0:00:38.67,A_Body,,0,0,0,,{\pos(540,790)}여기서부터가 너무 신기했던 게
+Dialogue: 0,0:00:38.67,0:00:40.27,A_Body,,0,0,0,,{\pos(540,790)}퍼자켓을 싹둑 자르면
+Dialogue: 0,0:00:40.27,0:00:41.60,A_Body,,0,0,0,,{\pos(540,790)}털까지 같이 잘려서
+Dialogue: 0,0:00:41.60,0:00:44.10,A_Body,,0,0,0,,{\pos(540,790)}진짜 강아지 미용 망한 것처럼 되거든요?!
+Dialogue: 0,0:00:44.10,0:00:46.30,A_Body,,0,0,0,,{\pos(540,790)}안감 원단만 위에 가볍게 잘라주니까
+Dialogue: 0,0:00:46.30,0:00:48.90,A_Body,,0,0,0,,{\pos(540,790)}털이 안 잘리고 스르륵 갈라지는 거예요
+Dialogue: 0,0:00:48.90,0:00:50.73,A_Body,,0,0,0,,{\pos(540,790)}그렇게 완성된 기다란 퍼를
+Dialogue: 0,0:00:50.73,0:00:52.23,A_Body,,0,0,0,,{\pos(540,790)}박음질만 하면 끝인데
+Dialogue: 0,0:00:52.23,0:00:53.70,A_Body,,0,0,0,,{\pos(540,790)}확실히 퍼를 두르니까
+Dialogue: 0,0:00:53.70,0:00:56.30,A_Body,,0,0,0,,{\pos(540,790)}그 짧은 시간에도 보온성이 확 올라가는 게
+Dialogue: 0,0:00:56.30,0:00:58.43,A_Body,,0,0,0,,{\pos(540,790)}느껴져서 너무 잘한 선택이었고
+Dialogue: 0,0:00:58.43,0:01:00.83,A_Body,,0,0,0,,{\pos(540,790)}스커트 완성되면 2탄으로 돌아올게요
+Dialogue: 0,0:00:04.27,0:00:08.13,H_HookSh,,0,0,0,,{\pos(540,883)\blur6\fs96}{\alpha&HFF&\t(112,113,\alpha&H00&)}동{\alpha&HFF&\t(219,220,\alpha&H00&)}대{\alpha&HFF&\t(326,327,\alpha&H00&)}문 {\alpha&HFF&\t(432,433,\alpha&H00&)}말{\alpha&HFF&\t(652,653,\alpha&H00&)}고 {\alpha&HFF&\t(872,873,\alpha&H00&)}집{\alpha&HFF&\t(1043,1044,\alpha&H00&)}에 {\alpha&HFF&\t(1213,1214,\alpha&H00&)}있{\alpha&HFF&\t(1332,1333,\alpha&H00&)}는 {\alpha&HFF&\t(1452,1453,\alpha&H00&)}옷{\alpha&HFF&\t(1599,1600,\alpha&H00&)}으{\alpha&HFF&\t(1746,1747,\alpha&H00&)}로
+Dialogue: 1,0:00:04.27,0:00:08.13,H_Hook,,0,0,0,,{\pos(540,880)\fs96}{\alpha&HFF&\t(112,113,\alpha&H00&)}{\c&HFFB3C6&}동{\alpha&HFF&\t(219,220,\alpha&H00&)}{\c&HFFB3C6&}대{\alpha&HFF&\t(326,327,\alpha&H00&)}{\c&HFFB3C6&}문 {\alpha&HFF&\t(432,433,\alpha&H00&)}{\c&HFFFFFF&}말{\alpha&HFF&\t(652,653,\alpha&H00&)}{\c&HFFFFFF&}고 {\alpha&HFF&\t(872,873,\alpha&H00&)}{\c&HFFFFFF&}집{\alpha&HFF&\t(1043,1044,\alpha&H00&)}{\c&HFFFFFF&}에 {\alpha&HFF&\t(1213,1214,\alpha&H00&)}{\c&HFFFFFF&}있{\alpha&HFF&\t(1332,1333,\alpha&H00&)}{\c&HFFFFFF&}는 {\alpha&HFF&\t(1452,1453,\alpha&H00&)}{\c&HFFFFFF&}옷{\alpha&HFF&\t(1599,1600,\alpha&H00&)}{\c&HFFFFFF&}으{\alpha&HFF&\t(1746,1747,\alpha&H00&)}{\c&HFFFFFF&}로
+Dialogue: 0,0:00:04.27,0:00:08.13,H_HookSh,,0,0,0,,{\pos(540,1028)\blur6}{\alpha&HFF&\t(1892,1893,\alpha&H00&)}나{\alpha&HFF&\t(2043,2044,\alpha&H00&)}만{\alpha&HFF&\t(2192,2193,\alpha&H00&)}의 {\alpha&HFF&\t(2412,2413,\alpha&H00&)}스{\alpha&HFF&\t(2562,2563,\alpha&H00&)}커{\alpha&HFF&\t(2712,2713,\alpha&H00&)}트
+Dialogue: 1,0:00:04.27,0:00:08.13,H_Hook,,0,0,0,,{\pos(540,1025)}{\alpha&HFF&\t(1892,1893,\alpha&H00&)}{\c&HFFFFFF&}나{\alpha&HFF&\t(2043,2044,\alpha&H00&)}{\c&HFFFFFF&}만{\alpha&HFF&\t(2192,2193,\alpha&H00&)}{\c&HFFFFFF&}의 {\alpha&HFF&\t(2412,2413,\alpha&H00&)}{\c&HFFB3C6&}스{\alpha&HFF&\t(2562,2563,\alpha&H00&)}{\c&HFFB3C6&}커{\alpha&HFF&\t(2712,2713,\alpha&H00&)}{\c&HFFB3C6&}트
+Dialogue: 0,0:00:04.27,0:00:08.13,H_HookSh,,0,0,0,,{\pos(540,1198)\blur6}{\alpha&HFF&\t(2933,2934,\alpha&H00&)}만{\alpha&HFF&\t(3039,3040,\alpha&H00&)}들{\alpha&HFF&\t(3146,3147,\alpha&H00&)}기 {\alpha&HFF&\t(3252,3253,\alpha&H00&)}1{\alpha&HFF&\t(3477,3478,\alpha&H00&)}탄
+Dialogue: 1,0:00:04.27,0:00:08.13,H_Hook,,0,0,0,,{\pos(540,1195)}{\alpha&HFF&\t(2933,2934,\alpha&H00&)}{\c&HFFFFFF&}만{\alpha&HFF&\t(3039,3040,\alpha&H00&)}{\c&HFFFFFF&}들{\alpha&HFF&\t(3146,3147,\alpha&H00&)}{\c&HFFFFFF&}기 {\alpha&HFF&\t(3252,3253,\alpha&H00&)}{\c&HFFFFFF&}1{\alpha&HFF&\t(3477,3478,\alpha&H00&)}{\c&HFFFFFF&}탄
