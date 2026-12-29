@@ -52,9 +52,9 @@ Dialogue: 0,0:00:52.23,0:00:53.70,A_Body,,0,0,0,,{\pos(540,790)}확실히 퍼를
 Dialogue: 0,0:00:53.70,0:00:56.30,A_Body,,0,0,0,,{\pos(540,790)}그 짧은 시간에도 보온성이 확 올라가는 게
 Dialogue: 0,0:00:56.30,0:00:58.43,A_Body,,0,0,0,,{\pos(540,790)}느껴져서 너무 잘한 선택이었고
 Dialogue: 0,0:00:58.43,0:01:00.83,A_Body,,0,0,0,,{\pos(540,790)}스커트 완성되면 2탄으로 돌아올게요
-Dialogue: 0,0:00:04.27,0:00:08.13,H_HookSh,,0,0,0,,{\pos(540,883)\blur6\fs96}{\alpha&HFF&\t(82,83,\alpha&H00&)}동대문 {\alpha&HFF&\t(402,403,\alpha&H00&)}말고 {\alpha&HFF&\t(842,843,\alpha&H00&)}집에 {\alpha&HFF&\t(1182,1183,\alpha&H00&)}있는 {\alpha&HFF&\t(1422,1423,\alpha&H00&)}옷으로
-Dialogue: 1,0:00:04.27,0:00:08.13,H_Hook,,0,0,0,,{\pos(540,880)\fs96}{\alpha&HFF&\t(82,83,\alpha&H00&)}{\c&HFFB3C6&}동대문 {\alpha&HFF&\t(402,403,\alpha&H00&)}{\c&HFFFFFF&}말고 {\alpha&HFF&\t(842,843,\alpha&H00&)}{\c&HFFFFFF&}집에 {\alpha&HFF&\t(1182,1183,\alpha&H00&)}{\c&HFFFFFF&}있는 {\alpha&HFF&\t(1422,1423,\alpha&H00&)}{\c&HFFFFFF&}옷으로
-Dialogue: 0,0:00:04.27,0:00:08.13,H_HookSh,,0,0,0,,{\pos(540,1028)\blur6}{\alpha&HFF&\t(1862,1863,\alpha&H00&)}나만의 {\alpha&HFF&\t(2382,2383,\alpha&H00&)}스커트
-Dialogue: 1,0:00:04.27,0:00:08.13,H_Hook,,0,0,0,,{\pos(540,1025)}{\alpha&HFF&\t(1862,1863,\alpha&H00&)}{\c&HFFFFFF&}나만의 {\alpha&HFF&\t(2382,2383,\alpha&H00&)}{\c&HFFB3C6&}스커트
-Dialogue: 0,0:00:04.27,0:00:08.13,H_HookSh,,0,0,0,,{\pos(540,1198)\blur6}{\alpha&HFF&\t(2902,2903,\alpha&H00&)}만들기 {\alpha&HFF&\t(3222,3223,\alpha&H00&)}1탄
-Dialogue: 1,0:00:04.27,0:00:08.13,H_Hook,,0,0,0,,{\pos(540,1195)}{\alpha&HFF&\t(2902,2903,\alpha&H00&)}{\c&HFFFFFF&}만들기 {\alpha&HFF&\t(3222,3223,\alpha&H00&)}{\c&HFFFFFF&}1탄
+Dialogue: 0,0:00:04.27,0:00:08.13,H_HookSh,,0,0,0,,{\pos(540,883)\blur6\fs96}동대문 말고 집에 있는 옷으로
+Dialogue: 1,0:00:04.27,0:00:08.13,H_Hook,,0,0,0,,{\pos(540,880)\fs96}{\c&HFFB3C6&}동대문{\c&HFFFFFF&} 말고 집에 있는 옷으로
+Dialogue: 0,0:00:06.13,0:00:08.13,H_HookSh,,0,0,0,,{\pos(540,1028)\blur6}나만의 스커트
+Dialogue: 1,0:00:06.13,0:00:08.13,H_Hook,,0,0,0,,{\pos(540,1025)}나만의 {\c&HFFB3C6&}스커트
+Dialogue: 0,0:00:06.13,0:00:08.13,H_HookSh,,0,0,0,,{\pos(540,1198)\blur6}만들기 1탄
+Dialogue: 1,0:00:06.13,0:00:08.13,H_Hook,,0,0,0,,{\pos(540,1195)}만들기 1탄
