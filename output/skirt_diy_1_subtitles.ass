@@ -1,0 +1,65 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: A_Body,Pretendard Medium,48,&H00FFFFFF,&H00FFFFFF,&H90000000,&H80000000,0,0,0,0,90,100,0,0,1,1,2,5,40,40,0,1
+Style: A_Sub,Pretendard Medium,42,&H00FFFFFF,&H00FFFFFF,&H003F30A0,&H00000000,0,0,0,0,90,100,0,0,3,9,0,5,40,40,0,1
+Style: D_Cap,Pretendard Medium,66,&H00FFFFFF,&H00FFFFFF,&HA0000000,&H96000000,0,0,0,0,100,100,2,0,1,1.2,2,5,40,40,0,1
+Style: F_Tag,Pretendard Medium,50,&H00101010,&H00101010,&H00B8F3FF,&H00000000,0,0,0,0,85,100,0,0,3,10,0,5,40,40,0,1
+Style: F_Hook,Gothic A1 Light,230,&H00FFFFFF,&H00FFFFFF,&H00302820,&H64000000,0,0,0,0,78,100,-3,0,1,3.5,2,5,20,20,0,1
+Style: F_Label,Pretendard Medium,50,&H00101010,&H00101010,&H00B8F3FF,&H00000000,0,0,0,0,85,100,0,0,3,11,0,5,40,40,0,1
+Style: H_Hook,Pretendard,186,&H00FFFFFF,&H00FFFFFF,&H00303030,&H00000000,-1,0,0,0,66,112,-4,0,1,1,0,5,20,20,0,1
+Style: H_HookSh,Pretendard,186,&HA0000000,&HA0000000,&HA0000000,&H00000000,-1,0,0,0,66,112,-4,0,1,3,0,5,20,20,0,1
+Style: H_Cap,Pretendard Medium,46,&H00FFFFFF,&H00FFFFFF,&H80000000,&H80000000,0,0,0,0,95,100,0,0,1,1,2,5,40,40,0,1
+Style: G_Title,Pretendard SemiBold,215,&H00FFFFFF,&H00FFFFFF,&H00000000,&H70000000,0,0,0,0,72,100,-6,0,1,0,4,5,20,20,0,1
+Style: G_Label,Pretendard Medium,95,&H00FFFFFF,&H00FFFFFF,&H00000000,&H70000000,0,0,0,0,72,100,-2,0,1,0,3,5,20,20,0,1
+Style: I_Hook,Song Myung,240,&H00FFFFFF,&H00FFFFFF,&H00181818,&H78000000,0,0,0,0,54,118,-8,0,1,4,3,5,20,20,0,1
+Style: I_Small,Song Myung,135,&H00FFFFFF,&H00FFFFFF,&H00181818,&H78000000,0,0,0,0,58,114,-5,0,1,3,2,5,20,20,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.73,0:00:05.07,A_Body,,0,0,0,,{\pos(540,1150)}요즘 브랜드마다 이렇게
+Dialogue: 0,0:00:05.07,0:00:07.47,A_Body,,0,0,0,,{\pos(540,1150)}밑단에 퍼가 들어간 스커트가 많이 보이는데
+Dialogue: 0,0:00:07.47,0:00:09.63,A_Body,,0,0,0,,{\pos(540,1150)}아니 옷장에 스커트가 그렇게 많은데
+Dialogue: 0,0:00:09.63,0:00:11.27,A_Body,,0,0,0,,{\pos(540,1150)}이런 스커트만 없는 거예요
+Dialogue: 0,0:00:11.27,0:00:12.80,A_Body,,0,0,0,,{\pos(540,1150)}단독으로 입어도 예쁘지만
+Dialogue: 0,0:00:12.80,0:00:14.43,A_Body,,0,0,0,,{\pos(540,1150)}저는 마침 안 입는 퍼자켓
+Dialogue: 0,0:00:14.43,0:00:16.27,A_Body,,0,0,0,,{\pos(540,1150)}컬러까지 딱 봐도 조화롭길래
+Dialogue: 0,0:00:16.27,0:00:17.93,A_Body,,0,0,0,,{\pos(540,1150)}무작정 수선집에 챙겨갔어요
+Dialogue: 0,0:00:17.93,0:00:20.13,A_Body,,0,0,0,,{\pos(540,1150)}이거 그냥 잘라서 붙이면 되는 거 아니야?
+Dialogue: 0,0:00:20.13,0:00:22.27,A_Body,,0,0,0,,{\pos(540,1150)}라고 생각하면 진짜 오산인 게
+Dialogue: 0,0:00:22.27,0:00:24.73,A_Body,,0,0,0,,{\pos(540,1150)}퍼 3cm 정도를 한 바퀴 붙이기로 하고
+Dialogue: 0,0:00:22.27,0:00:24.73,A_Sub,,0,0,0,,{\pos(540,1215)}3cm
+Dialogue: 0,0:00:24.73,0:00:26.73,A_Body,,0,0,0,,{\pos(540,1150)}바로 사장님 집도가 시작되었는데
+Dialogue: 0,0:00:26.73,0:00:29.07,A_Body,,0,0,0,,{\pos(540,1150)}실밥 하나씩 조심스레 뜯은 다음에
+Dialogue: 0,0:00:29.07,0:00:31.33,A_Body,,0,0,0,,{\pos(540,1150)}붙일 원단 3cm 알맞게 표시하고
+Dialogue: 0,0:00:31.33,0:00:33.33,A_Body,,0,0,0,,{\pos(540,1150)}여기서부터가 너무 신기했던 게
+Dialogue: 0,0:00:33.33,0:00:34.80,A_Body,,0,0,0,,{\pos(540,1150)}퍼자켓을 싹둑 자르면
+Dialogue: 0,0:00:34.80,0:00:36.27,A_Body,,0,0,0,,{\pos(540,1150)}털까지 같이 잘려서
+Dialogue: 0,0:00:36.27,0:00:38.73,A_Body,,0,0,0,,{\pos(540,1150)}진짜 강아지 미용 망한 것처럼 되거든요?!
+Dialogue: 0,0:00:38.73,0:00:40.03,A_Body,,0,0,0,,{\pos(540,1150)}사장님이 가위 끝으로
+Dialogue: 0,0:00:40.03,0:00:42.47,A_Body,,0,0,0,,{\pos(540,1150)}안감 원단만 위에 가볍게 잘라주니까
+Dialogue: 0,0:00:42.47,0:00:44.87,A_Body,,0,0,0,,{\pos(540,1150)}털이 안 잘리고 스르륵 갈라지는 거예요
+Dialogue: 0,0:00:44.87,0:00:46.73,A_Body,,0,0,0,,{\pos(540,1150)}그렇게 완성된 기다란 퍼를
+Dialogue: 0,0:00:46.73,0:00:48.13,A_Body,,0,0,0,,{\pos(540,1150)}박음질만 하면 끝인데
+Dialogue: 0,0:00:48.13,0:00:49.67,A_Body,,0,0,0,,{\pos(540,1150)}기장이 살짝 고민돼서
+Dialogue: 0,0:00:49.67,0:00:50.87,A_Body,,0,0,0,,{\pos(540,1150)}빠르게 피팅해봤어요
+Dialogue: 0,0:00:50.87,0:00:52.43,A_Body,,0,0,0,,{\pos(540,1150)}가장 하단에 이어 붙이면
+Dialogue: 0,0:00:52.43,0:00:54.13,A_Body,,0,0,0,,{\pos(540,1150)}스커트 총기장이 길어져서
+Dialogue: 0,0:00:54.13,0:00:56.13,A_Body,,0,0,0,,{\pos(540,1150)}그냥 스커트 위에 덧대기로 했습니다
+Dialogue: 0,0:00:56.13,0:00:57.63,A_Body,,0,0,0,,{\pos(540,1150)}확실히 퍼를 두르니까
+Dialogue: 0,0:00:57.63,0:01:00.23,A_Body,,0,0,0,,{\pos(540,1150)}그 짧은 시간에도 보온성이 확 올라가는 게
+Dialogue: 0,0:00:57.63,0:01:00.23,A_Sub,,0,0,0,,{\pos(540,1215)}보온성 UP
+Dialogue: 0,0:01:00.23,0:01:02.13,A_Body,,0,0,0,,{\pos(540,1150)}느껴져서 너무 잘한 선택이었고
+Dialogue: 0,0:01:02.13,0:01:04.55,A_Body,,0,0,0,,{\pos(540,1150)}스커트 완성되면 2탄으로 돌아올게요
+Dialogue: 0,0:00:00.00,0:00:03.75,H_HookSh,,0,0,0,,{\pos(540,1003)\blur6\fs96}동대문 말고 집에 있는 옷으로
+Dialogue: 1,0:00:00.00,0:00:03.75,H_Hook,,0,0,0,,{\pos(540,1000)\fs96}동대문 말고 집에 있는 옷으로
+Dialogue: 0,0:00:00.00,0:00:03.75,H_HookSh,,0,0,0,,{\pos(540,1143)\blur6}나만의 스커트
+Dialogue: 1,0:00:00.00,0:00:03.75,H_Hook,,0,0,0,,{\pos(540,1140)}나만의 {\c&HFFB3C6&}스커트
+Dialogue: 0,0:00:00.90,0:00:03.75,H_HookSh,,0,0,0,,{\pos(540,1313)\blur6}만들기 1탄
+Dialogue: 1,0:00:00.90,0:00:03.75,H_Hook,,0,0,0,,{\pos(540,1310)}만들기 {\c&HFFB3C6&}1탄
