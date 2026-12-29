@@ -24,8 +24,8 @@ Style: I_Small,Song Myung,135,&H00FFFFFF,&H00FFFFFF,&H00181818,&H78000000,0,0,0,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.00,0:00:01.30,SitCom,,0,0,0,,{\pos(540,430)}허어~ 대박이다
-Dialogue: 0,0:00:01.30,0:00:03.40,SitCom,,0,0,0,,{\pos(540,430)\fs80}사장님 저 너무 신기해서\N소름 돋아요
+Dialogue: 0,0:00:00.00,0:00:01.30,A_Body,,0,0,0,,{\pos(540,430)}허어~ 대박이다
+Dialogue: 0,0:00:01.30,0:00:03.40,A_Body,,0,0,0,,{\pos(540,430)}사장님 저 너무 신기해서 소름 돋아요
 Dialogue: 0,0:00:08.13,0:00:09.43,A_Body,,0,0,0,,{\pos(540,790)}요즘 브랜드마다 이렇게
 Dialogue: 0,0:00:09.43,0:00:11.90,A_Body,,0,0,0,,{\pos(540,790)}밑단에 퍼가 들어간 스커트가 많이 보이는데
 Dialogue: 0,0:00:11.90,0:00:14.17,A_Body,,0,0,0,,{\pos(540,790)}아니 옷장에 스커트가 그렇게 많은데
@@ -52,9 +52,9 @@ Dialogue: 0,0:00:52.23,0:00:53.70,A_Body,,0,0,0,,{\pos(540,790)}확실히 퍼를
 Dialogue: 0,0:00:53.70,0:00:56.30,A_Body,,0,0,0,,{\pos(540,790)}그 짧은 시간에도 보온성이 확 올라가는 게
 Dialogue: 0,0:00:56.30,0:00:58.43,A_Body,,0,0,0,,{\pos(540,790)}느껴져서 너무 잘한 선택이었고
 Dialogue: 0,0:00:58.43,0:01:00.83,A_Body,,0,0,0,,{\pos(540,790)}스커트 완성되면 2탄으로 돌아올게요
-Dialogue: 0,0:00:04.27,0:00:08.13,H_HookSh,,0,0,0,,{\pos(540,883)\blur6\fs96}{\alpha&HFF&\t(112,113,\alpha&H00&)}동{\alpha&HFF&\t(219,220,\alpha&H00&)}대{\alpha&HFF&\t(326,327,\alpha&H00&)}문 {\alpha&HFF&\t(432,433,\alpha&H00&)}말{\alpha&HFF&\t(652,653,\alpha&H00&)}고 {\alpha&HFF&\t(872,873,\alpha&H00&)}집{\alpha&HFF&\t(1043,1044,\alpha&H00&)}에 {\alpha&HFF&\t(1213,1214,\alpha&H00&)}있{\alpha&HFF&\t(1332,1333,\alpha&H00&)}는 {\alpha&HFF&\t(1452,1453,\alpha&H00&)}옷{\alpha&HFF&\t(1599,1600,\alpha&H00&)}으{\alpha&HFF&\t(1746,1747,\alpha&H00&)}로
-Dialogue: 1,0:00:04.27,0:00:08.13,H_Hook,,0,0,0,,{\pos(540,880)\fs96}{\alpha&HFF&\t(112,113,\alpha&H00&)}{\c&HFFB3C6&}동{\alpha&HFF&\t(219,220,\alpha&H00&)}{\c&HFFB3C6&}대{\alpha&HFF&\t(326,327,\alpha&H00&)}{\c&HFFB3C6&}문 {\alpha&HFF&\t(432,433,\alpha&H00&)}{\c&HFFFFFF&}말{\alpha&HFF&\t(652,653,\alpha&H00&)}{\c&HFFFFFF&}고 {\alpha&HFF&\t(872,873,\alpha&H00&)}{\c&HFFFFFF&}집{\alpha&HFF&\t(1043,1044,\alpha&H00&)}{\c&HFFFFFF&}에 {\alpha&HFF&\t(1213,1214,\alpha&H00&)}{\c&HFFFFFF&}있{\alpha&HFF&\t(1332,1333,\alpha&H00&)}{\c&HFFFFFF&}는 {\alpha&HFF&\t(1452,1453,\alpha&H00&)}{\c&HFFFFFF&}옷{\alpha&HFF&\t(1599,1600,\alpha&H00&)}{\c&HFFFFFF&}으{\alpha&HFF&\t(1746,1747,\alpha&H00&)}{\c&HFFFFFF&}로
-Dialogue: 0,0:00:04.27,0:00:08.13,H_HookSh,,0,0,0,,{\pos(540,1028)\blur6}{\alpha&HFF&\t(1892,1893,\alpha&H00&)}나{\alpha&HFF&\t(2043,2044,\alpha&H00&)}만{\alpha&HFF&\t(2192,2193,\alpha&H00&)}의 {\alpha&HFF&\t(2412,2413,\alpha&H00&)}스{\alpha&HFF&\t(2562,2563,\alpha&H00&)}커{\alpha&HFF&\t(2712,2713,\alpha&H00&)}트
-Dialogue: 1,0:00:04.27,0:00:08.13,H_Hook,,0,0,0,,{\pos(540,1025)}{\alpha&HFF&\t(1892,1893,\alpha&H00&)}{\c&HFFFFFF&}나{\alpha&HFF&\t(2043,2044,\alpha&H00&)}{\c&HFFFFFF&}만{\alpha&HFF&\t(2192,2193,\alpha&H00&)}{\c&HFFFFFF&}의 {\alpha&HFF&\t(2412,2413,\alpha&H00&)}{\c&HFFB3C6&}스{\alpha&HFF&\t(2562,2563,\alpha&H00&)}{\c&HFFB3C6&}커{\alpha&HFF&\t(2712,2713,\alpha&H00&)}{\c&HFFB3C6&}트
-Dialogue: 0,0:00:04.27,0:00:08.13,H_HookSh,,0,0,0,,{\pos(540,1198)\blur6}{\alpha&HFF&\t(2933,2934,\alpha&H00&)}만{\alpha&HFF&\t(3039,3040,\alpha&H00&)}들{\alpha&HFF&\t(3146,3147,\alpha&H00&)}기 {\alpha&HFF&\t(3252,3253,\alpha&H00&)}1{\alpha&HFF&\t(3477,3478,\alpha&H00&)}탄
-Dialogue: 1,0:00:04.27,0:00:08.13,H_Hook,,0,0,0,,{\pos(540,1195)}{\alpha&HFF&\t(2933,2934,\alpha&H00&)}{\c&HFFFFFF&}만{\alpha&HFF&\t(3039,3040,\alpha&H00&)}{\c&HFFFFFF&}들{\alpha&HFF&\t(3146,3147,\alpha&H00&)}{\c&HFFFFFF&}기 {\alpha&HFF&\t(3252,3253,\alpha&H00&)}{\c&HFFFFFF&}1{\alpha&HFF&\t(3477,3478,\alpha&H00&)}{\c&HFFFFFF&}탄
+Dialogue: 0,0:00:04.27,0:00:08.13,H_HookSh,,0,0,0,,{\pos(540,883)\blur6\fs96}{\alpha&HFF&\t(82,83,\alpha&H00&)}동대문 {\alpha&HFF&\t(402,403,\alpha&H00&)}말고 {\alpha&HFF&\t(842,843,\alpha&H00&)}집에 {\alpha&HFF&\t(1182,1183,\alpha&H00&)}있는 {\alpha&HFF&\t(1422,1423,\alpha&H00&)}옷으로
+Dialogue: 1,0:00:04.27,0:00:08.13,H_Hook,,0,0,0,,{\pos(540,880)\fs96}{\alpha&HFF&\t(82,83,\alpha&H00&)}{\c&HFFB3C6&}동대문 {\alpha&HFF&\t(402,403,\alpha&H00&)}{\c&HFFFFFF&}말고 {\alpha&HFF&\t(842,843,\alpha&H00&)}{\c&HFFFFFF&}집에 {\alpha&HFF&\t(1182,1183,\alpha&H00&)}{\c&HFFFFFF&}있는 {\alpha&HFF&\t(1422,1423,\alpha&H00&)}{\c&HFFFFFF&}옷으로
+Dialogue: 0,0:00:04.27,0:00:08.13,H_HookSh,,0,0,0,,{\pos(540,1028)\blur6}{\alpha&HFF&\t(1862,1863,\alpha&H00&)}나만의 {\alpha&HFF&\t(2382,2383,\alpha&H00&)}스커트
+Dialogue: 1,0:00:04.27,0:00:08.13,H_Hook,,0,0,0,,{\pos(540,1025)}{\alpha&HFF&\t(1862,1863,\alpha&H00&)}{\c&HFFFFFF&}나만의 {\alpha&HFF&\t(2382,2383,\alpha&H00&)}{\c&HFFB3C6&}스커트
+Dialogue: 0,0:00:04.27,0:00:08.13,H_HookSh,,0,0,0,,{\pos(540,1198)\blur6}{\alpha&HFF&\t(2902,2903,\alpha&H00&)}만들기 {\alpha&HFF&\t(3222,3223,\alpha&H00&)}1탄
+Dialogue: 1,0:00:04.27,0:00:08.13,H_Hook,,0,0,0,,{\pos(540,1195)}{\alpha&HFF&\t(2902,2903,\alpha&H00&)}{\c&HFFFFFF&}만들기 {\alpha&HFF&\t(3222,3223,\alpha&H00&)}{\c&HFFFFFF&}1탄
